@@ -2,11 +2,11 @@
 
 <img src="assets/wolf-banner.png" alt="WOLF" width="880">
 
-[فارسی](#فارسی) | [English](#english) | [Русский](#русский) | [中文](#中文)
+[English](#english) | [Русский](#русский) | [中文](#中文) | [فارسی](#فارسی)
 
 # 🐺 WOLF
 
-**ربات تلگرام با بیش از ۱۰۰ قابلیت کاربردی · Telegram bot with 100+ practical tools**
+**Telegram bot with 100+ practical tools · ربات تلگرام با بیش از ۱۰۰ قابلیت کاربردی**
 
 <a href="https://t.me/WolfProbot"><img src="assets/btn-start.svg" alt="START THE BOT — @WolfProbot" width="230"></a>
 
@@ -14,46 +14,6 @@
 [![100+](https://img.shields.io/badge/100%2B-FEATURES-00B894?style=for-the-badge)](https://t.me/WolfProbot)
 [![4 Languages](https://img.shields.io/badge/4-LANGUAGES-E17055?style=for-the-badge)](https://t.me/WolfProbot)
 [![Telegram](https://img.shields.io/badge/CHANNEL-Barcode__Tm-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Barcode_Tm)
-
-</div>
-
----
-
-<a id="فارسی"></a>
-
-<div dir="rtl">
-
-<div align="center">
-
-## 🇮🇷 فارسی
-
-### 👑 ربات تلگرام WOLF با بیش از ۱۰۰ قابلیت کاربردی
-
-</div>
-
-**💎 قابلیت‌های ربات:**
-
-- ادیت موزیک پیشرفته
-- ادیت ویدیو پیشرفته
-- تبدیل لینک به فایل و فایل به لینک
-- دانلودر از سایت‌ها و شبکه‌های اجتماعی مختلف: Pinterest, Instagram, YouTube, X (Twitter), Facebook, TikTok, Google Drive, MediaFire, Mega, Spotify, Threads, SoundCloud, Aparat, Pornhub, xHamster, xnxx, analvids, Youporn, xxx, erome
-- امکان دانلود پست از چنل‌های تلگرامی با فوروارد بسته
-- امکان سرچ موزیک از طریق ویس
-- امکان ادیت و تغییر نام فایل
-- قابلیت‌های بخش مینی‌اپ: در گوشهٔ پایین صفحهٔ ربات یک گزینه به اسم **Tools** وجود دارد؛ با کلیک روی آن وارد یک دنیای دیگر از امکانات می‌شوید که شامل پخش شبکه‌های ماهواره‌ای، مدیریت فایل‌های آپلودی، مبدل قیمت ارز و دلار، پروکسی‌یاب، مترجم، چت با هوش مصنوعی، چکر آی‌پی، چکر DNS، هواشناسی، رمزنگاری متن، زیبانویس متن، تقویم، قیمت بازار، ماشین‌حساب و... است
-- و ده‌ها قابلیت دیگر
-
-> ⚠️ **توجه:** بخش دانلودر از سایت‌های +۱۸ مسئولیت استفاده ازش با خودتونه. هدف از این قابلیت اینه که نیازی نباشه از ربات‌های دیگه که اشتراک می‌خوان استفاده کنید.
-
-> 🤝 این ربات در دو نسخهٔ اشتراکی و رایگان در دسترسه؛ نسخهٔ اشتراکی دارای محدودیت کمتری است و در آینده احتمالاً نسخهٔ الترا هم اضافه می‌شه. لطفاً اگر در ربات هر مشکلی دیدید سریع گزارش بدید تا رفع شه.
-
-<div align="center">
-
-<a href="https://t.me/WolfProbot"><img src="assets/btn-start-farsi.svg" alt="ورود به ربات — @WolfProbot" width="215"></a>
-
-🆔 **لینک ربات:** [@WolfProbot](https://t.me/WolfProbot)
-
-</div>
 
 </div>
 
@@ -162,6 +122,46 @@
 <a href="https://t.me/WolfProbot"><img src="assets/btn-start-zh.svg" alt="打开机器人 — @WolfProbot" width="215"></a>
 
 🆔 **机器人链接：** [@WolfProbot](https://t.me/WolfProbot)
+
+</div>
+
+---
+
+<a id="فارسی"></a>
+
+<div dir="rtl">
+
+<div align="center">
+
+## 🇮🇷 فارسی
+
+### 👑 ربات تلگرام WOLF با بیش از ۱۰۰ قابلیت کاربردی
+
+</div>
+
+**💎 قابلیت‌های ربات:**
+
+- ادیت موزیک پیشرفته
+- ادیت ویدیو پیشرفته
+- تبدیل لینک به فایل و فایل به لینک
+- دانلودر از سایت‌ها و شبکه‌های اجتماعی مختلف: Pinterest, Instagram, YouTube, X (Twitter), Facebook, TikTok, Google Drive, MediaFire, Mega, Spotify, Threads, SoundCloud, Aparat, Pornhub, xHamster, xnxx, analvids, Youporn, xxx, erome
+- امکان دانلود پست از چنل‌های تلگرامی با فوروارد بسته
+- امکان سرچ موزیک از طریق ویس
+- امکان ادیت و تغییر نام فایل
+- قابلیت‌های بخش مینی‌اپ: در گوشهٔ پایین صفحهٔ ربات یک گزینه به اسم **Tools** وجود دارد؛ با کلیک روی آن وارد یک دنیای دیگر از امکانات می‌شوید که شامل پخش شبکه‌های ماهواره‌ای، مدیریت فایل‌های آپلودی، مبدل قیمت ارز و دلار، پروکسی‌یاب، مترجم، چت با هوش مصنوعی، چکر آی‌پی، چکر DNS، هواشناسی، رمزنگاری متن، زیبانویس متن، تقویم، قیمت بازار، ماشین‌حساب و... است
+- و ده‌ها قابلیت دیگر
+
+> ⚠️ **توجه:** بخش دانلودر از سایت‌های +۱۸ مسئولیت استفاده ازش با خودتونه. هدف از این قابلیت اینه که نیازی نباشه از ربات‌های دیگه که اشتراک می‌خوان استفاده کنید.
+
+> 🤝 این ربات در دو نسخهٔ اشتراکی و رایگان در دسترسه؛ نسخهٔ اشتراکی دارای محدودیت کمتری است و در آینده احتمالاً نسخهٔ الترا هم اضافه می‌شه. لطفاً اگر در ربات هر مشکلی دیدید سریع گزارش بدید تا رفع شه.
+
+<div align="center">
+
+<a href="https://t.me/WolfProbot"><img src="assets/btn-start-farsi.svg" alt="ورود به ربات — @WolfProbot" width="215"></a>
+
+🆔 **لینک ربات:** [@WolfProbot](https://t.me/WolfProbot)
+
+</div>
 
 </div>
 
