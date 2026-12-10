@@ -1,26 +1,33 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1120" height="200" viewBox="0 0 1120 200" role="img" aria-label="ورود به ربات WOLF در تلگرام">
 <defs>
 <linearGradient id="bgf" x1="0" y1="0" x2="1" y2="1">
-<stop offset="0" stop-color="#7C4DFF"/><stop offset=".5" stop-color="#5E35B1"/><stop offset="1" stop-color="#2A1B6B"/>
+<stop offset="0" stop-color="#9575FF"/><stop offset=".5" stop-color="#6C4BEF"/><stop offset="1" stop-color="#3A2299"/>
 </linearGradient>
 <linearGradient id="glossf" x1="0" y1="0" x2="0" y2="1">
-<stop offset="0" stop-color="#ffffff" stop-opacity=".34"/><stop offset=".6" stop-color="#ffffff" stop-opacity=".045"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+<stop offset="0" stop-color="#ffffff" stop-opacity=".38"/><stop offset=".62" stop-color="#ffffff" stop-opacity=".05"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
 </linearGradient>
 <filter id="shf" x="-15%" y="-40%" width="130%" height="190%">
 <feDropShadow dx="0" dy="7" stdDeviation="10" flood-color="#2A1B6B" flood-opacity=".45"/>
 </filter>
-<style>.f1{font-family:'Vazirmatn','Segoe UI',Tahoma,Arial,sans-serif;font-weight:700;fill:#ffffff}</style>
+<style>
+.f1{font-family:'Vazirmatn','Segoe UI',Tahoma,Arial,sans-serif;font-weight:700;fill:#fff}
+.f2{font-family:'Vazirmatn','Segoe UI',Tahoma,Arial,sans-serif;font-weight:600;fill:#EDE7FF}
+</style>
 </defs>
 <g filter="url(#shf)"><rect x="8" y="8" width="1104" height="184" rx="92" fill="url(#bgf)"/></g>
-<rect x="16" y="16" width="1088" height="84" rx="42" fill="url(#glossf)"/>
+<rect x="16" y="16" width="1088" height="86" rx="43" fill="url(#glossf)"/>
 <rect x="8" y="8" width="1104" height="184" rx="92" fill="none" stroke="#ffffff" stroke-opacity=".5" stroke-width="4"/>
 <circle cx="994" cy="100" r="66" fill="#ffffff" fill-opacity=".14"/>
+<circle cx="994" cy="100" r="50" fill="none" stroke="#ffffff" stroke-opacity=".26" stroke-width="3"/>
 <g transform="translate(950,60) scale(3.4)" fill="#ffffff">
 <path d="M23 2 L2 10.5 L10 13.5 L12.5 22 L16.5 15 Z"/>
 <path d="M10 13.5 L16.5 15 L23 2 Z" fill-opacity=".7"/>
 </g>
-<g direction="rtl" text-anchor="middle">
-<text class="f1" x="470" y="98" font-size="62">ورود به ربات</text>
-<text class="f1" x="470" y="152" font-size="34" font-weight="600" fill="#EDE7FF">@WolfProbot &#183; بیش از ۱۰۰ قابلیت</text>
+<g text-anchor="middle">
+<text class="f1" x="470" y="96" font-size="62">ورود به ربات</text>
+<text class="f2" x="470" y="148" font-size="32">@WolfProbot  &#183;  بیش از ۱۰۰ قابلیت</text>
+</g>
+<g transform="translate(76,74) scale(2.3)" fill="#ffffff" fill-opacity=".9">
+<path d="M20 5 L8 12 L20 19 Z"/>
 </g>
 </svg>
