@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="200" viewBox="0 0 1120 200" role="img" aria-label="Start the WOLF bot on Telegram">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#4FC3F7"/><stop offset=".45" stop-color="#2196F3"/><stop offset="1" stop-color="#0A63C4"/>
+</linearGradient>
+<linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#ffffff" stop-opacity=".38"/><stop offset=".6" stop-color="#ffffff" stop-opacity=".05"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+</linearGradient>
+<filter id="sh" x="-15%" y="-40%" width="130%" height="190%">
+<feDropShadow dx="0" dy="7" stdDeviation="10" flood-color="#0A63C4" flood-opacity=".45"/>
+</filter>
+<style>.lbl{font-family:'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;font-weight:700;fill:#ffffff}</style>
+</defs>
+<g filter="url(#sh)"><rect x="8" y="8" width="1104" height="184" rx="92" fill="url(#bg)"/></g>
+<rect x="16" y="16" width="1088" height="84" rx="42" fill="url(#gloss)"/>
+<rect x="8" y="8" width="1104" height="184" rx="92" fill="none" stroke="#ffffff" stroke-opacity=".55" stroke-width="4"/>
+<circle cx="126" cy="100" r="66" fill="#ffffff" fill-opacity=".16"/>
+<g transform="translate(85,59) scale(3.4)" fill="#ffffff">
+<path d="M23 2 L2 10.5 L10 13.5 L12.5 22 L16.5 15 Z"/>
+<path d="M10 13.5 L16.5 15 L23 2 Z" fill-opacity=".72"/>
+</g>
+<text class="lbl" x="240" y="96" font-size="66" letter-spacing="1">START THE BOT</text>
+<text class="lbl" x="244" y="154" font-size="36" font-weight="600" fill="#E8F5FF">@WolfProbot &#183; 100+ tools</text>
+</svg>
