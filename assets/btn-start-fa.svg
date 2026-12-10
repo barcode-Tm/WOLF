@@ -1,19 +1,19 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="380" height="96" viewBox="0 0 380 96" role="img" aria-label="ورود به ربات WOLF در تلگرام">
 <defs>
 <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
-<stop offset="0" stop-color="#9A79FF"/><stop offset=".5" stop-color="#6C4BEF"/><stop offset="1" stop-color="#3A2299"/>
+<stop offset="0" stop-color="#54C3F8"/><stop offset=".5" stop-color="#2196F3"/><stop offset="1" stop-color="#0C63C6"/>
 </linearGradient>
 <linearGradient id="s" x1="0" y1="0" x2="0" y2="1">
-<stop offset="0" stop-color="#ffffff" stop-opacity=".40"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+<stop offset="0" stop-color="#ffffff" stop-opacity=".42"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
 </linearGradient>
 </defs>
 <rect x="2" y="2" width="376" height="92" rx="46" fill="url(#g)"/>
 <rect x="6" y="6" width="368" height="40" rx="20" fill="url(#s)"/>
-<rect x="2" y="2" width="376" height="92" rx="46" fill="none" stroke="#ffffff" stroke-opacity=".45" stroke-width="2.5"/>
-<circle cx="334" cy="48" r="26" fill="#ffffff" fill-opacity=".16"/>
-<g transform="translate(321,34) scale(1.1)" fill="#ffffff">
+<rect x="2" y="2" width="376" height="92" rx="46" fill="none" stroke="#ffffff" stroke-opacity=".5" stroke-width="2.5"/>
+<circle cx="46" cy="48" r="26" fill="#ffffff" fill-opacity=".18"/>
+<g transform="translate(33,34) scale(1.1)" fill="#ffffff">
 <path d="M23 2 L2 10.5 L10 13.5 L12.5 22 L16.5 15 Z"/>
 <path d="M10 13.5 L16.5 15 L23 2 Z" fill-opacity=".7"/>
 </g>
-<text x="290" y="60" text-anchor="end" direction="rtl" font-family="'Vazirmatn','Segoe UI',Tahoma,Arial,sans-serif" font-size="34" font-weight="700" fill="#ffffff">ورود به ربات</text>
+<text x="84" y="60" font-family="'Vazirmatn',Tahoma,'Segoe UI',Arial,sans-serif" font-size="34" font-weight="700" fill="#ffffff">ورود به ربات</text>
 </svg>
