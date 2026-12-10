@@ -8,7 +8,7 @@
 
 **ربات تلگرام با بیش از ۱۰۰ قابلیت کاربردی · Telegram bot with 100+ practical tools**
 
-<a href="https://t.me/WolfProbot"><img src="assets/btn-start.svg" alt="START THE BOT — @WolfProbot" width="600"></a>
+<a href="https://t.me/WolfProbot"><img src="assets/btn-start.svg" alt="START THE BOT — @WolfProbot" width="230"></a>
 
 [![Mini App](https://img.shields.io/badge/TOOLS-MINI_APP-6C5CE7?style=for-the-badge)](https://t.me/WolfProbot)
 [![100+](https://img.shields.io/badge/100%2B-FEATURES-00B894?style=for-the-badge)](https://t.me/WolfProbot)
@@ -49,7 +49,7 @@
 
 <div align="center">
 
-<a href="https://t.me/WolfProbot"><img src="assets/btn-start-fa.svg" alt="ورود به ربات — @WolfProbot" width="540"></a>
+<a href="https://t.me/WolfProbot"><img src="assets/btn-start-fa.svg" alt="ورود به ربات — @WolfProbot" width="215"></a>
 
 🆔 **لینک ربات:** [@WolfProbot](https://t.me/WolfProbot)
 
@@ -87,7 +87,7 @@
 
 <div align="center">
 
-<a href="https://t.me/WolfProbot"><img src="assets/btn-start.svg" alt="START THE BOT — @WolfProbot" width="540"></a>
+<a href="https://t.me/WolfProbot"><img src="assets/btn-start.svg" alt="START THE BOT — @WolfProbot" width="215"></a>
 
 🆔 **Bot link:** [@WolfProbot](https://t.me/WolfProbot)
 
@@ -123,7 +123,7 @@
 
 <div align="center">
 
-<a href="https://t.me/WolfProbot"><img src="assets/btn-start-ru.svg" alt="ОТКРЫТЬ БОТА — @WolfProbot" width="540"></a>
+<a href="https://t.me/WolfProbot"><img src="assets/btn-start-ru.svg" alt="ОТКРЫТЬ БОТА — @WolfProbot" width="215"></a>
 
 🆔 **Ссылка на бота:** [@WolfProbot](https://t.me/WolfProbot)
 
@@ -159,7 +159,7 @@
 
 <div align="center">
 
-<a href="https://t.me/WolfProbot"><img src="assets/btn-start-zh.svg" alt="打开机器人 — @WolfProbot" width="540"></a>
+<a href="https://t.me/WolfProbot"><img src="assets/btn-start-zh.svg" alt="打开机器人 — @WolfProbot" width="215"></a>
 
 🆔 **机器人链接：** [@WolfProbot](https://t.me/WolfProbot)
 
@@ -169,7 +169,7 @@
 
 <div align="center">
 
-<a href="https://t.me/WolfProbot"><img src="assets/btn-start.svg" alt="START THE BOT — @WolfProbot" width="600"></a>
+<a href="https://t.me/WolfProbot"><img src="assets/btn-start.svg" alt="START THE BOT — @WolfProbot" width="230"></a>
 
 Powered by **Barcode_Tm**
 

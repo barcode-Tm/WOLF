@@ -1,33 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="200" viewBox="0 0 1120 200" role="img" aria-label="在 Telegram 中打开 WOLF 机器人">
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="96" viewBox="0 0 380 96" role="img" aria-label="在 Telegram 中打开 WOLF 机器人">
 <defs>
-<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-<stop offset="0" stop-color="#4FC3F7"/><stop offset=".45" stop-color="#2196F3"/><stop offset="1" stop-color="#0A63C4"/>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#54C3F8"/><stop offset=".5" stop-color="#2196F3"/><stop offset="1" stop-color="#0C63C6"/>
 </linearGradient>
-<linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1">
-<stop offset="0" stop-color="#ffffff" stop-opacity=".40"/><stop offset=".62" stop-color="#ffffff" stop-opacity=".05"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+<linearGradient id="s" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#ffffff" stop-opacity=".42"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
 </linearGradient>
-<filter id="sh" x="-15%" y="-40%" width="130%" height="190%">
-<feDropShadow dx="0" dy="7" stdDeviation="10" flood-color="#0A63C4" flood-opacity=".45"/>
-</filter>
-<style>
-.t1{font-family:'Segoe UI','Microsoft YaHei',Roboto,Arial,sans-serif;font-weight:700;fill:#fff}
-.t2{font-family:'Segoe UI','Microsoft YaHei',Roboto,Arial,sans-serif;font-weight:600;fill:#E8F5FF}
-</style>
 </defs>
-<g filter="url(#sh)"><rect x="8" y="8" width="1104" height="184" rx="92" fill="url(#bg)"/></g>
-<rect x="16" y="16" width="1088" height="86" rx="43" fill="url(#gloss)"/>
-<rect x="8" y="8" width="1104" height="184" rx="92" fill="none" stroke="#ffffff" stroke-opacity=".55" stroke-width="4"/>
-<circle cx="126" cy="100" r="66" fill="#ffffff" fill-opacity=".16"/>
-<circle cx="126" cy="100" r="50" fill="none" stroke="#ffffff" stroke-opacity=".28" stroke-width="3"/>
-<g transform="translate(85,59) scale(3.4)" fill="#ffffff">
+<rect x="2" y="2" width="376" height="92" rx="46" fill="url(#g)"/>
+<rect x="6" y="6" width="368" height="40" rx="20" fill="url(#s)"/>
+<rect x="2" y="2" width="376" height="92" rx="46" fill="none" stroke="#ffffff" stroke-opacity=".5" stroke-width="2.5"/>
+<circle cx="46" cy="48" r="26" fill="#ffffff" fill-opacity=".18"/>
+<g transform="translate(33,34) scale(1.1)" fill="#ffffff">
 <path d="M23 2 L2 10.5 L10 13.5 L12.5 22 L16.5 15 Z"/>
-<path d="M10 13.5 L16.5 15 L23 2 Z" fill-opacity=".72"/>
+<path d="M10 13.5 L16.5 15 L23 2 Z" fill-opacity=".7"/>
 </g>
-<g text-anchor="middle">
-<text class="t1" x="664" y="94" font-size="62" letter-spacing="4">打开机器人</text>
-<text class="t2" x="664" y="146" font-size="32">@WolfProbot  &#183;  100 多项功能</text>
-</g>
-<g transform="translate(1030,74) scale(2.3)" fill="#ffffff" fill-opacity=".9">
-<path d="M8 5 L20 12 L8 19 Z"/>
-</g>
+<text x="86" y="60" font-family="'Segoe UI','Microsoft YaHei',Roboto,Arial,sans-serif" font-size="34" font-weight="700" fill="#ffffff">打开机器人</text>
 </svg>
