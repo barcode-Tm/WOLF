@@ -49,7 +49,7 @@
 
 <div align="center">
 
-<a href="https://t.me/WolfProbot"><img src="assets/btn-start-fa.svg" alt="ورود به ربات — @WolfProbot" width="215"></a>
+<a href="https://t.me/WolfProbot"><img src="assets/btn-start-farsi.svg" alt="ورود به ربات — @WolfProbot" width="215"></a>
 
 🆔 **لینک ربات:** [@WolfProbot](https://t.me/WolfProbot)
 
