@@ -169,8 +169,6 @@
 
 <div align="center">
 
-<a href="https://t.me/WolfProbot"><img src="assets/btn-start.svg" alt="START THE BOT — @WolfProbot" width="230"></a>
-
 Powered by **Barcode_Tm**
 
 </div>
